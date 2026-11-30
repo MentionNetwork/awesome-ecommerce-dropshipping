@@ -69,8 +69,7 @@ Where your store actually lives.
 - [Klaviyo](https://www.klaviyo.com/) - Email + SMS marketing automation (see Marketing).
 - [ReConvert](https://reconvert.io/) - Post-purchase upsells and thank-you page funnels.
 - [WooCommerce Extensions](https://woocommerce.com/products/) - Official WooCommerce add-on marketplace.
-  - [Onyxcine Catalog](https://onyxcine.com/catalog) - Client-side Shopify CSV pre-flight fixer nd supplier price-hike, MAP, and ghost-SKU diff tool running locally in Chrome.
-
+  - [Onyxcine Catalog](https://onyxcine.com/catalog) - Client-side Shopify CSV pre-flight fixer and supplier price-hike, MAP, and ghost-SKU diff tool running locally in Chrome.- [Onyxcine Catalog](https://onyxcine.com/catalog) - Client-side Shopify CSV pre-flight fixer nd supplier price-hike, MAP, and ghost-SKU diff tool running locally in Chrome.
 
 ## Dropshipping Suppliers & Marketplaces
 
