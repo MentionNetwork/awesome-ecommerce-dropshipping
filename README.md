@@ -196,6 +196,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 - [TikTok for Business](https://www.tiktok.com/business/) - Short-form and Spark Ads; primary channel for viral products.
 - [Google Ads](https://ads.google.com/) - Search, Shopping, and Performance Max campaigns.
 - [Klaviyo](https://www.klaviyo.com/) - Email + SMS flows that drive repeat revenue.
+- [Poptin](https://www.poptin.com/) - Builds signup popups and embedded forms, segments subscribers, and runs email campaigns and automations.
 - [Postscript](https://postscript.io/) - SMS marketing built for Shopify.
 - [Triple Whale](https://www.triplewhale.com/) - Attribution and ad analytics for DTC.
 
