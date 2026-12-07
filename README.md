@@ -216,6 +216,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 
 ## Payments & Finance
 
+- [Seller Tool Shed](https://sellertoolshed.com/selling-price-calculator/) - Calculates a selling price and break-even price from costs, shipping, marketplace fees and a target margin.
 - [Stripe](https://stripe.com/) - Developer-friendly global payments.
 - [Shopify Payments](https://www.shopify.com/payments) - Native, lowest-friction Shopify checkout.
 - [PayPal](https://www.paypal.com/) - Widely trusted alternative checkout.
