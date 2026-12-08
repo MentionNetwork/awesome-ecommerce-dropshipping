@@ -111,6 +111,7 @@ Find winning products with data instead of guesswork.
 - [Minea](https://en.minea.com/) - Ad-spy and product discovery across Meta/TikTok/Pinterest.
 - [PPSPY](https://www.ppspy.com/) - Shopify store and product sales estimation.
 - [Peeksta](https://www.peeksta.com/) - Product research + ad spy for dropshippers.
+- [CNSourceKit](https://cnsourcekit.com/) - Free 1688 landed-cost and currency-spread calculators, plus a bulk sourcing-link converter.
 
 > **Tip:** For raw search-demand data at scale (search volume, difficulty, CPC), operators can query [DataForSEO](https://dataforseo.com/) directly or use the open-source [OpenSEO](https://openseo.so/) front-end.
 
