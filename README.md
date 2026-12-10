@@ -193,6 +193,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 ## Marketing & Advertising
 
 - [Meta Ads](https://www.facebook.com/business/ads) - Facebook/Instagram paid acquisition — still the DTC workhorse.
+- [Technovier Meta Ads ROAS Calculator](https://technovier.com/tools/meta-ads-roas-calculator) - Free calculator for refund-adjusted advertising ROAS, break-even revenue, and campaign contribution using ad spend, gross margin, and other campaign costs.
 - [TikTok for Business](https://www.tiktok.com/business/) - Short-form and Spark Ads; primary channel for viral products.
 - [Google Ads](https://ads.google.com/) - Search, Shopping, and Performance Max campaigns.
 - [Klaviyo](https://www.klaviyo.com/) - Email + SMS flows that drive repeat revenue.
