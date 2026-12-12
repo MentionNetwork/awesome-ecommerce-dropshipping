@@ -67,6 +67,7 @@ Where your store actually lives.
 - [Judge.me](https://judge.me/) - Product reviews and UGC.
 - [Loox](https://loox.io/) - Photo/video reviews built for dropshipping social proof.
 - [Klaviyo](https://www.klaviyo.com/) - Email + SMS marketing automation (see Marketing).
+- [FairValid](https://fairvalid.com) - Verify supplied email addresses and bulk lists before importing them into an email marketing workflow; account required, 300 shared free credits monthly, with paid top-ups available.
 - [ReConvert](https://reconvert.io/) - Post-purchase upsells and thank-you page funnels.
 - [WooCommerce Extensions](https://woocommerce.com/products/) - Official WooCommerce add-on marketplace.
 
