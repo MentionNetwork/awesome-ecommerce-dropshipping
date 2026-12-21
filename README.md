@@ -189,6 +189,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 - [Gorgias](https://www.gorgias.com/) - AI-assisted helpdesk and customer support automation.
 - [Rep AI](https://www.hellorep.ai/) - AI shopping assistant / conversational sales agent.
 - [MentionNetwork](https://github.com/MentionNetwork) - Measure and improve how your brand and products appear in AI answers (GEO / AI visibility).
+- [Nexior](https://studio.acedata.cloud/) - Self-hostable image workspace for creating product photo variants from a reference image through a metered AI API.
 
 ## Marketing & Advertising
 
