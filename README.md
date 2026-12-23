@@ -213,6 +213,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 - [Hotjar](https://www.hotjar.com/) - Heatmaps and session recordings.
 - [Lucky Orange](https://www.luckyorange.com/) - Session replay and conversion funnels.
 - [Peel](https://www.peelinsights.com/) - Retention and cohort analytics for DTC.
+- [DigiSkala OOS Lost Sales Calculator](https://digiskala.com/oos-lost-sales-calculator/) - Estimates revenue lost to out-of-stock periods from selling price, average daily sales and stockout duration.
 
 ## Payments & Finance
 
