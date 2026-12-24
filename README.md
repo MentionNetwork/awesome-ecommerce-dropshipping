@@ -187,6 +187,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 - [Jasper](https://www.jasper.ai/) - AI copywriting for product pages, ads, and email.
 - [Octane AI](https://www.octaneai.com/) - AI quizzes and personalization for Shopify.
 - [Gorgias](https://www.gorgias.com/) - AI-assisted helpdesk and customer support automation.
+- [reselling.bot](https://reselling.bot/) - Uses AI to draft product listings from photos and helps resellers manage listings and inventory across supported marketplaces.
 - [Rep AI](https://www.hellorep.ai/) - AI shopping assistant / conversational sales agent.
 - [MentionNetwork](https://github.com/MentionNetwork) - Measure and improve how your brand and products appear in AI answers (GEO / AI visibility).
 
