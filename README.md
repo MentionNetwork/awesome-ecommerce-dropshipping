@@ -221,6 +221,8 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 - [PayPal](https://www.paypal.com/) - Widely trusted alternative checkout.
 - [Juni](https://www.juni.co/) / [Mercury](https://mercury.com/) - Banking and cards built for ecommerce operators.
 
+- [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) - Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even price per sale. No sign-up.
+
 ## Communities & Newsletters
 
 - [r/dropship](https://www.reddit.com/r/dropship/) - Operator discussion and reality checks.
