@@ -220,6 +220,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 - [Shopify Payments](https://www.shopify.com/payments) - Native, lowest-friction Shopify checkout.
 - [PayPal](https://www.paypal.com/) - Widely trusted alternative checkout.
 - [Juni](https://www.juni.co/) / [Mercury](https://mercury.com/) - Banking and cards built for ecommerce operators.
+- [Whatnot Fee Calculator](https://whatnot-fee-calculator-fawn.vercel.app/) - Free fee and payout calculator for Whatnot live-selling sellers, with tiered commission by category and sales volume.
 
 ## Communities & Newsletters
 
