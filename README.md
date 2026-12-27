@@ -220,6 +220,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 - [Shopify Payments](https://www.shopify.com/payments) - Native, lowest-friction Shopify checkout.
 - [PayPal](https://www.paypal.com/) - Widely trusted alternative checkout.
 - [Juni](https://www.juni.co/) / [Mercury](https://mercury.com/) - Banking and cards built for ecommerce operators.
+- [Etsy Fee Calculator](https://etsy-fee-calculator-six.vercel.app/) - Line-by-line Etsy fee breakdown with profit, margin and break-even price per sale.
 
 ## Communities & Newsletters
 
