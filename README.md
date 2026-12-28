@@ -84,6 +84,7 @@ Where you source products without holding inventory.
 - [Modalyst](https://modalyst.co/) - Supplier network with independent and name-brand products.
 - [SaleHoo](https://www.salehoo.com/) - Vetted wholesale and dropshipping supplier directory.
 - [Alibaba](https://www.alibaba.com/) - Wholesale/bulk and private-label manufacturing at scale.
+- [SourceHunt](https://celebrated-caramel-36771a.netlify.app/) - Directory of Chinese factories scored by public third-party audit records (factory area, machinery, report numbers) with sourcing guides in 13 languages.
 
 ## Print on Demand
 
