@@ -63,6 +63,7 @@ Where your store actually lives.
 
 ## Apps & Plugins
 
+- [BeyondForge WooCommerce Feed Preview](https://github.com/DarkSpike83/beyondforge-workflow-examples/tree/main/woocommerce) - Matches WooCommerce products to store pages offline and prepares a JSON file for an optional metered audit on Apify.
 - [Shopify App Store](https://apps.shopify.com/) - Thousands of apps for every store function.
 - [Judge.me](https://judge.me/) - Product reviews and UGC.
 - [Loox](https://loox.io/) - Photo/video reviews built for dropshipping social proof.
