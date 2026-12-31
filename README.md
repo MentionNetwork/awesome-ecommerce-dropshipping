@@ -220,6 +220,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 - [Shopify Payments](https://www.shopify.com/payments) - Native, lowest-friction Shopify checkout.
 - [PayPal](https://www.paypal.com/) - Widely trusted alternative checkout.
 - [Juni](https://www.juni.co/) / [Mercury](https://mercury.com/) - Banking and cards built for ecommerce operators.
+-  [MarginPine](https://marginpine.com/profit-margin-calculator/) - Free, no-signup US/USD calculator for gross and fee-aware net profit margin and target-margin pricing.
 
 ## Communities & Newsletters
 
