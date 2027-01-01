@@ -192,6 +192,7 @@ AI tools that store owners can plug in today. For the forward-looking protocol a
 
 ## Marketing & Advertising
 
+- [AdPack](https://adpack.crisplo.com) - Local-first Chrome & Edge Side Panel for public Meta Ad Library creative research; exports 17-column UTF-8 BOM CSV/JSON briefs and local offline reference packs with zero cloud lock-in.
 - [Meta Ads](https://www.facebook.com/business/ads) - Facebook/Instagram paid acquisition — still the DTC workhorse.
 - [TikTok for Business](https://www.tiktok.com/business/) - Short-form and Spark Ads; primary channel for viral products.
 - [Google Ads](https://ads.google.com/) - Search, Shopping, and Performance Max campaigns.
