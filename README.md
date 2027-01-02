@@ -68,6 +68,7 @@ Where your store actually lives.
 - [Loox](https://loox.io/) - Photo/video reviews built for dropshipping social proof.
 - [Klaviyo](https://www.klaviyo.com/) - Email + SMS marketing automation (see Marketing).
 - [ReConvert](https://reconvert.io/) - Post-purchase upsells and thank-you page funnels.
+- [Stock Carryover Check](https://github.com/grape0919/stock-carryover-check#english-guide) - Compares closing and opening stock by SKU offline and flags missing codes, duplicate rows and quantity differences.
 - [WooCommerce Extensions](https://woocommerce.com/products/) - Official WooCommerce add-on marketplace.
 
 ## Dropshipping Suppliers & Marketplaces
